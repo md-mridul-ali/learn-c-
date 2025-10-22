@@ -1,0 +1,14 @@
+E:\Learn_C#\bin\Debug\net8.0\Learn_C#.exe
+E:\Learn_C#\bin\Debug\net8.0\Learn_C#.deps.json
+E:\Learn_C#\bin\Debug\net8.0\Learn_C#.runtimeconfig.json
+E:\Learn_C#\bin\Debug\net8.0\Learn_C#.dll
+E:\Learn_C#\bin\Debug\net8.0\Learn_C#.pdb
+E:\Learn_C#\obj\Debug\net8.0\Learn_C#.GeneratedMSBuildEditorConfig.editorconfig
+E:\Learn_C#\obj\Debug\net8.0\Learn_C#.AssemblyInfoInputs.cache
+E:\Learn_C#\obj\Debug\net8.0\Learn_C#.AssemblyInfo.cs
+E:\Learn_C#\obj\Debug\net8.0\Learn_C#.csproj.CoreCompileInputs.cache
+E:\Learn_C#\obj\Debug\net8.0\Learn_C#.dll
+E:\Learn_C#\obj\Debug\net8.0\refint\Learn_C#.dll
+E:\Learn_C#\obj\Debug\net8.0\Learn_C#.pdb
+E:\Learn_C#\obj\Debug\net8.0\Learn_C#.genruntimeconfig.cache
+E:\Learn_C#\obj\Debug\net8.0\ref\Learn_C#.dll
